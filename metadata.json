@@ -1,0 +1,5 @@
+{
+  "name": "Hesper Agent",
+  "description": "A React-based chat interface, showcasing a sophisticated dark-themed UI with a three-panel layout for chat, preview, and controls. Built with TypeScript and styled with Tailwind CSS.",
+  "requestFramePermissions": []
+}
